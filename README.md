@@ -1,7 +1,7 @@
-# Trabalho 2: Pub/Sub, Ênfase D (Kafka x NATS JetStream) com ferramenta em Go
+# Pub/Sub, Ênfase D (Kafka x NATS JetStream) com ferramenta em Go
 
 ## 0. Pré-requisitos
-Docker + Compose, Git, Go 1.23+ (no host; o binário roda dentro dos contêineres).
+Docker + Compose, Git, Go 1.26 (no host; o binário roda dentro dos contêineres).
 
 ## 1. Compilar a ferramenta (uma vez)
 ```bash
